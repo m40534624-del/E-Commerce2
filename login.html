@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Register E-commerce</title>
+</head>
+
+<body style="background: #e9e9e9;">
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>E-commerce</h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li> <a href="register.html">Register</a></li>
+                        <li> <a href="login.html">Login</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            .<form action="">
+                <h2>Login</h2>
+                <div class="inp">
+                    <label for="Email">Email</label>
+                    <input type="email" name="" id="email_log">
+                    <div class="inp">
+                        <label for="Password">Password</label>
+                        <input type="password" name="" id="pass_log">
+                    </div>
+                    <button id="btn_log">Login</button>
+                    <p>You Dont Have Account? <a href="/register.html">Sign up</a></p>
+            </form>
+        </div>
+    </main>
+    <script>
+        let emailLog = window.email_log,
+            passLog = window.pass_log,
+            btnLog = window.btn_log;
+
+
+        btnLog.onclick = (e) => {
+            e.preventDefault();
+            if (emailLog.value == "" || passLog.value == "") {
+                alert("please Fill Data");
+            }
+            else {
+                if (emailLog.value == localStorage.getItem("Email") && passLog.value == localStorage.getItem("Password")) {
+                    location = "index.html";
+                }
+                else {
+                    alert("please Enter correct Data")
+                }
+            }
+        }
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.11.0/axios.min.js"
+        referrerpolicy="no-referrer"></script>
+    <script src="./main.js" defer></script>
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>E-commerce</h1>
+                </div>
+                <nav>
+                    <ul class="nav">
+                        <li> <a href="register.html">Register</a></li>
+                        <li> <a href="login.html">Login</a></li>
+                    </ul>
+                    <ul class="nav-log">
+                        <li><a href="#main-page">Home</a></li>
+                        <li><a href="#about-page">About</a></li>
+                        <li><a href="#products">Product</a></li>
+                        <li><a href="#"><i class="fa-solid fa-cart-shopping"></i><span class="cart-count">0</span></a>
+                        </li>
+                        <li><a href="#" id="profileId">Profile</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <main class="home" id="main-page">
+        <div class="container">
+            <div class="main-content">
+                <h2>Online Shopping</h2>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nulla hic quis corporis animi accusamus.
+                    Provident, aperiam temporibus? Dolore, non at.</p>
+                <button><a href="#products">Product</a></button>
+                <button class="btnCart">Cart<i class="fa-solid fa-cart-shopping "></i></button>
+            </div>
+        </div>
+    </main>
+    <section id="about-page">
+        <div class="container">
+            <div class="about-content">
+                <div class="text">
+                    <h2>About Store</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum, nesciunt accusamus. Esse delectus
+                        odio ratione quod animi necessitatibus, nostrum aliquid, quas pariatur dignissimos quos natus
+                        minus nihil aliquam facere accusantium!</p>
+                    <button><a href="#products">Go Shopping</a></button>
+                </div>
+                <div class="img">
+                    <img src="3.png" alt="img">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="products">
+        <div class="container">
+            <div class="products-content">
+                .<h2>Products</h2>
+                <div class="boxs">
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="cart">
+        <div class="container">
+            <p><i class="fa-solid fa-circle-xmark"></i></p>
+            <div class="cart-content">
+            </div>
+        </div>
+    </section>
+    <section class="profile">
+        <div class="container">
+            <div class="profile-content">
+                <p><i class="fa-solid sold fa-circle-xmark"></i></p>
+                <div class="img">
+                    <img id="imgId" src="./3.png" alt="">
+                    <div class="choose">
+                        <input type="file" name="" id="inpId" onchange="imgChange()">
+                        <i class="fa-solid fa-file-arrow-up"></i>
+                        <div>
+                            <i class="fa-solid fa-trash-can" onclick="RemoveImg()"></i>
+                        </div>
+                    </div>
+                    
+                    
+                </div>
+                <ul class="info">
+                    
+                </ul>
+                <button><a href="login.html">LogOut</a><i class="fa-solid fa-right-to-bracket"></i></button>
+            </div>
+        </div>
+    </section>
+    <footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>E-commerce</h3>
+                <p>Your trusted online shopping destination. Quality products at affordable prices.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#main-page">Home</a></li>
+                    <li><a href="#about-page">About</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="register.html">Register</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Categories</h4>
+                <ul>
+                    <li><a href="#">Electronics</a></li>
+                    <li><a href="#">Clothing</a></li>
+                    <li><a href="#">Home & Garden</a></li>
+                    <li><a href="#">Sports</a></li>
+                    <li><a href="#">Books</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <ul class="contact-info">
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Street, Cairo, Egypt</li>
+                    <li><i class="fas fa-phone"></i> +20 123 456 7890</li>
+                    <li><i class="fas fa-envelope"></i> info@ecommerce.com</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 E-commerce Store. All rights reserved. | Designed by <span>Mo Gomaa</span></p>
+        </div>
+    </div>
+    </footer>
+</body>
+
+</html>

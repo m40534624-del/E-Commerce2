@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Register E-commerce</title>
+</head>
+
+<body style="background: #e9e9e9;">
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>E-commerce</h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li> <a href="register.html">Register</a></li>
+                        <li> <a href="login.html">Login</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            .<form action="">
+                <h2>Create Account</h2>
+                <div class="inp">
+                    <label for="name">Name</label>
+                    <input type="text" name="" id="name_reg">
+                </div>
+                <div class="inp">
+                    <label for="Email">Email</label>
+                    <input type="email" name="" id="email_reg">
+                </div>
+                <div class="inp">
+                    <label for="Phone">Phone Number</label>
+                    <input type="tel" name="" id="phone_reg">
+                </div>
+                <div class="inp">
+                    <label for="Password">Password</label>
+                    <input type="password" name="" id="pass_reg">
+                </div>
+                <div class="inp">
+                    <label for="Password2">Confirm Password</label>
+                    <input type="password" name="" id="pass2_reg">
+                </div>
+                <button id="btn_reg">Create Account</button>
+                <p> You Have Account? <a href="./login.html">Login</a></p>
+
+            </form>
+        </div>
+    </main>
+    <script>
+        let nameReg = window.name_reg,
+        emailReg = window.email_reg,
+        phoneReg = window.phone_reg,
+        passwordReg = window.pass_reg,
+        passwordReg2 = window.pass2_reg,
+        btn_reg = window.btn_reg;
+
+
+
+
+
+
+        btn_reg.onclick = (e)=>{
+            e.preventDefault();
+                
+            if(nameReg.value=="" || emailReg.value == "" || phoneReg.value =="" || passwordReg.value == "" || passwordReg2.value == "")
+            {
+                alert("please Fill Data");
+                if(passwordReg.value != passwordReg2.value){
+                    alert("Please Enter Password like ConfirmPassword")
+                }
+            }else{
+                if(passwordReg.value != passwordReg2.value){
+                    alert("Please Enter Password like Confirm Password");
+                }else {
+                    
+                    localStorage.setItem("user",nameReg.value)
+                    localStorage.setItem("Email",emailReg.value)
+                    localStorage.setItem("phone",phoneReg.value)
+                    localStorage.setItem("Password",passwordReg.value)
+                    localStorage.setItem("Confirm Password",passwordReg2.value)
+                
+    
+                    location = "login.html";
+                }
+
+            }
+        }
+
+
+
+
+
+    </script>
+</body>
+
+</html>
